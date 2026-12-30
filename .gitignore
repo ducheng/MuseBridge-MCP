@@ -1,0 +1,25 @@
+# Secrets & local env (NEVER commit!)
+.env
+*.env
+.dev.vars
+BuiltInConfig.java
+
+# Compiled APKs & signing keys (may embed personal PHONE_KEY!)
+*.apk
+*.idsig
+*.aab
+*.keystore
+*.jks
+*.p12
+dist/
+android/out/
+android/libs/
+
+# Node & Wrangler artifacts
+node_modules/
+.wrangler/
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db

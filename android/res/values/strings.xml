@@ -1,0 +1,3 @@
+<resources>
+    <string name="desc">开启后台永驻连接后，允许 Muse 读取已授权应用的界面文字、点击和滚动。敏感金融类应用默认屏蔽，点悬浮停止键或通知栏可随时断开。</string>
+</resources>

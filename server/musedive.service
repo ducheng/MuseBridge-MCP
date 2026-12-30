@@ -1,0 +1,17 @@
+[Unit]
+Description=MuseDive private MCP bridge
+After=network.target
+[Service]
+DynamicUser=yes
+WorkingDirectory=/opt/musedive
+EnvironmentFile=/etc/musedive.env
+ExecStart=/usr/bin/node /opt/musedive/server.cjs
+Restart=on-failure
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+MemoryMax=192M
+LimitCORE=0
+[Install]
+WantedBy=multi-user.target
